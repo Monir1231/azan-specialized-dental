@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Demo concept sitemap - replace the domain with the clinic live domain before launch.
+Sitemap: https://www.azanspecializeddental.example/sitemap.xml

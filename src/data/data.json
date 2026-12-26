@@ -1,0 +1,1183 @@
+{
+  "project": {
+    "clientNumber": 2,
+    "leadId": "NEW-2026-002",
+    "status": "Demo concept built 26 Dec 2026 from verified public data (sheet, Google listing, Facebook). No official website or online booking found. Real clinic photos from Google Maps and the clinic Facebook profile were added 26 Dec 2026 (signboard, treatment room, logo, Dr. Tabassum Islam Toma, clinic desk photo and a scientific seminar photo, each with a source caption); remaining images are labelled demo images. Facebook cover photo could not be downloaded (403) and is not used or hotlinked. WhatsApp number unverified - booking route is a demo route to confirm before sending to the clinic.",
+    "demoLabel": "Demo concept website - real clinic photos are captioned with their source (Google Maps/Facebook); remaining demo images and demo content are labelled and will be replaced with the clinic's own before launch."
+  },
+  "clinic": {
+    "name": "Azan Specialized Dental Care and Maxillo-facial surgery center",
+    "fullName": "Azan Specialized Dental Care and Maxillo-facial surgery center",
+    "shortName": "Azan Specialized Dental Care",
+    "facebookName": "Azan Specialized Dental Care and Maxillo-facial surgery center",
+    "area": "Dhaka Uddan, Mohammadpur, Dhaka",
+    "tagline": "Your Smile, Our Passion",
+    "heroBadge": "Azan Specialized Dental Care and Maxillo-facial surgery center",
+    "heroTitleA": "Healthy Smile,",
+    "heroTitleB": "Confident You.",
+    "heroText": "We provide root canal, dental implant, orthodontics, maxillofacial surgery and complete family dental care in Dhaka Uddan, Mohammadpur - beside Turag Model School.",
+    "heroCaptionTitle": "Our treatment room in Dhaka Uddan",
+    "heroCaptionSub": "Root Canal · Implant · Orthodontics · Maxillofacial Surgery",
+    "address": "House 102, Turag 1 No Road, Dhaka Uddan, Mohammadpur, Dhaka-1207",
+    "addressShort": "Dhaka Uddan, Mohammadpur",
+    "landmark": "Beside Turag Model School, Dhaka Uddan",
+    "phone": "01685473530",
+    "phoneDisplay": "01685-473530",
+    "phoneTel": "+8801685473530",
+    "whatsapp": "8801685473530",
+    "whatsappDisplay": "01685-473530",
+    "whatsappNote": "WhatsApp status unverified - demo booking route, confirm before clinic send.",
+    "hoursDisplay": "Every day, 9:00 AM - 10:00 PM",
+    "closedDay": "None - open every day (Friday to confirm)",
+    "about": [
+      "Azan Specialized Dental Care and Maxillo-facial surgery center opened its new chamber in Dhaka Uddan, Mohammadpur in April 2026, beside Turag Model School.",
+      "The clinic offers root canal treatment, dental implants, orthodontics, maxillofacial surgery, wisdom tooth extraction, scaling and polishing, composite filling and smile design, digital X-ray, pediatric care and laser filling.",
+      "With modern equipment - RVG digital X-ray, Apex Locator, Endomotor and autoclave sterilisation - and a female oral and dental surgeon as Chief Consultant, the clinic focuses on comfortable, stress-free dental visits for the whole family."
+    ],
+    "establishedNote": "New chamber opened April 2026 beside Turag Model School",
+    "logoText": "AZAN",
+    "logoAccent": "DENTAL CARE",
+    "footerText": "Specialised dental and maxillofacial clinic in Dhaka Uddan, Mohammadpur - root canal, implant, orthodontics, surgery and complete family dental care beside Turag Model School.",
+    "trustCards": [
+      {
+        "title": "Mohammadpur, Dhaka",
+        "sub": "Dhaka Uddan · Beside Turag Model School"
+      },
+      {
+        "title": "Open Every Day",
+        "sub": "9:00 AM - 10:00 PM"
+      },
+      {
+        "title": "895 on Facebook",
+        "sub": "Community recommended in Mohammadpur"
+      }
+    ],
+    "mapTitle": "Visit us in Dhaka Uddan, Mohammadpur",
+    "mapCaption": "Clinic signboard — Clinic photo · Google Maps",
+    "areaShort": "Mohammadpur",
+    "aboutHeroText": "A specialised dental and maxillofacial clinic in Dhaka Uddan, Mohammadpur - root canal, implant, orthodontics, surgery and complete family dental care under one roof.",
+    "contactHeroText": "Call us, message on WhatsApp, or visit us in Dhaka Uddan, Mohammadpur, beside Turag Model School. We are open every day, 9:00 AM to 10:00 PM.",
+    "heroCaptionEyebrow": "Clinic photo — Google Maps"
+  },
+  "openingHours": {
+    "timeZone": "Asia/Dhaka",
+    "sessions": [
+      [
+        9,
+        22
+      ]
+    ],
+    "closedDay": null,
+    "display": "Every day · 9:00 AM - 10:00 PM"
+  },
+  "images": {
+    "hero": "images/real-operatory.webp",
+    "about": "images/real-dr-toma.webp",
+    "clinicInterior": "images/real-signboard.webp",
+    "treatment": "images/real-operatory.webp",
+    "smileResult": "images/smile-result-demo.webp",
+    "doctor": "images/real-dr-toma.webp",
+    "logo": "images/real-logo.webp",
+    "signboard": "images/real-signboard.webp",
+    "operatory": "images/real-operatory.webp",
+    "clinicianDesk": "images/real-clinician-desk.webp",
+    "seminar": "images/real-seminar.webp"
+  },
+  "trustStrip": [
+    {
+      "value": "895",
+      "label": "Facebook followers"
+    },
+    {
+      "value": "20+",
+      "label": "Dental services"
+    },
+    {
+      "value": "Every Day",
+      "label": "9 AM - 10 PM open"
+    },
+    {
+      "value": "Dhaka Uddan",
+      "label": "Beside Turag Model School"
+    }
+  ],
+  "aboutSection": {
+    "eyebrow": "About Us",
+    "heading": "Your Smile Deserves the Best Care",
+    "tagline": "Your Smile, Our Passion",
+    "intro": "Welcome to Azan Specialized Dental Care and Maxillo-facial surgery center, your trusted destination for comprehensive dental care and healthy smiles. We are committed to helping individuals and families achieve excellent oral health through quality dental treatments, advanced technology, and compassionate care.",
+    "moreText": "Our dental clinic provides a welcoming, comfortable, and patient-friendly environment where every patient receives personalized attention. From routine dental checkups and preventive care to advanced dental treatments, our goal is to make every dental visit a positive experience.",
+    "learnMoreLabel": "Learn More",
+    "mission": {
+      "title": "Our Mission",
+      "image": {
+        "src": "images/real-signboard.webp",
+        "alt": "Real photo of the illuminated Azan Specialized Dental Care and Maxillo-facial surgery center signboard at night",
+        "demo": false,
+        "caption": "Clinic photo — Google Maps",
+        "fit": "contain"
+      },
+      "text": "Our mission is to provide high-quality, affordable, and accessible dental care while promoting healthy smiles and improving the overall oral health of our community. We strive to deliver every treatment with professionalism, honesty, and compassion."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "image": {
+        "src": "images/real-operatory.webp",
+        "alt": "Real photo of the modern dental treatment room at Azan Specialized Dental Care",
+        "demo": false,
+        "caption": "Clinic photo — Google Maps"
+      },
+      "text": "Our vision is to become a trusted dental healthcare provider, recognized for excellence in dental services, patient satisfaction, modern technology, and continuous improvement in dental care."
+    },
+    "whyPointsTitle": "Why Choose Us",
+    "whyImage": {
+      "src": "images/real-clinician-desk.webp",
+      "alt": "Real photo inside Azan Specialized Dental Care, clinician in white coat at the clinic desk",
+      "demo": false,
+      "caption": "Clinic photo — Facebook",
+      "position": "center 30%"
+    },
+    "whyPoints": [
+      "Female-doctor care",
+      "RVG, Apex Locator & Endomotor",
+      "Autoclave sterilisation",
+      "Open every day, 9 AM - 10 PM",
+      "Beside Turag Model School, Dhaka Uddan"
+    ],
+    "commitment": {
+      "title": "Our Commitment",
+      "text": "At Azan Specialized Dental Care and Maxillo-facial surgery center, your oral health is our priority. We believe that a healthy smile can improve confidence, happiness, and quality of life. Our team is dedicated to building long-term relationships with patients through trust, quality care, and professional service.",
+      "boldLine": "Your Healthy Smile Is Our Greatest Achievement."
+    },
+    "cta": {
+      "heading": "Book Your Appointment Today",
+      "text": "Take the first step toward a healthier, brighter smile. Our friendly dental team is here to help you achieve the smile you deserve.",
+      "callLabel": "Call Us Today",
+      "bookLabel": "Book an Appointment"
+    },
+    "story": [
+      "Our new chamber opened in April 2026 beside Turag Model School, Dhaka Uddan, Mohammadpur, so families in Mohammadpur and Bosila can get complete dental care close to home.",
+      "Every treatment is explained clearly before it starts, with digital X-ray diagnosis and sterile, modern equipment - RVG digital X-ray, Apex Locator, Endomotor and autoclave sterilisation - so you can decide with confidence."
+    ],
+    "images": [
+      {
+        "src": "images/real-dr-toma.webp",
+        "alt": "Dr. Tabassum Islam Toma in white coat at her clinic desk, certificate on the wall behind her",
+        "caption": "Dr. Tabassum Islam Toma at the clinic — Clinic photo · Facebook",
+        "demo": false,
+        "position": "center 32%"
+      }
+    ],
+    "serviceGroups": [
+      {
+        "title": "General & Family Care",
+        "icon": "shield-check",
+        "note": "Everyday care for healthy teeth and gums.",
+        "services": [
+          "Scaling & Polishing",
+          "Pediatric Dentistry"
+        ]
+      },
+      {
+        "title": "Restorative Care",
+        "icon": "crown",
+        "note": "Save and rebuild damaged teeth.",
+        "services": [
+          "Root Canal Treatment",
+          "Composite Filling & Smile Design"
+        ]
+      },
+      {
+        "title": "Implant & Surgical Care",
+        "icon": "stethoscope",
+        "note": "Fixed replacements and specialist surgery.",
+        "services": [
+          "Dental Implant",
+          "Maxillofacial Surgery",
+          "Wisdom Tooth Extraction"
+        ]
+      },
+      {
+        "title": "Orthodontics",
+        "icon": "smile",
+        "note": "Straighten teeth and correct the bite.",
+        "services": [
+          "Orthodontic Treatment"
+        ]
+      },
+      {
+        "title": "Modern & Cosmetic Care",
+        "icon": "sparkles",
+        "note": "Digital diagnosis and a brighter smile.",
+        "services": [
+          "Digital X-ray (RVG)",
+          "Laser Filling"
+        ]
+      }
+    ],
+    "verifiedNote": "Clinic name, address area, phone, hours, doctor and service names are from the clinic's public Facebook posts and Google listing, checked 26 Dec 2026. Real clinic photos from Google Maps and Facebook are captioned with their source; any remaining demo images are labelled Demo image."
+  },
+  "services": [
+    {
+      "name": "Oral & Maxillofacial Surgery",
+      "category": "Oral & Maxillofacial Surgery",
+      "icon": "scan-face",
+      "slug": "maxillofacial-surgery",
+      "image": "images/maxillofacial-consult-demo.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image of a dentist explaining jaw treatment with a teeth model and panoramic X-ray",
+      "summary": "Specialist oral and maxillofacial surgical care - wisdom tooth surgery, surgical extraction, implant surgery and jaw problem assessment, planned clearly after examination and X-ray.",
+      "whoNeeds": "Painful or impacted wisdom teeth, broken teeth that need surgical removal, missing teeth planned for implants, or jaw pain, swelling or a lump inside the mouth that needs specialist assessment.",
+      "whatHappens": "Dr. Tabassum Islam Toma, Oral and Dental Surgeon (per clinic post), examines the area with digital X-ray, explains the surgical plan, steps and aftercare clearly before treatment, and performs the procedure with sterile protocol and proper anaesthesia.",
+      "aftercare": [
+        "Follow medicine and rest advice carefully.",
+        "Use cold compress as instructed.",
+        "Return immediately if bleeding or swelling increases."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For impacted teeth, jaw pain or swelling, and oral surgical problems.",
+      "featured": true,
+      "doctor": "Dr. Tabassum Islam Toma",
+      "doctorSlug": "dr-tabassum-islam-toma",
+      "subServices": [
+        {
+          "name": "Impacted Wisdom Tooth Surgery",
+          "text": "Surgical removal of tilted, half-erupted or buried wisdom teeth causing pain or swelling.",
+          "status": "Clinic post mentions wisdom tooth extraction / oral surgery"
+        },
+        {
+          "name": "Surgical Tooth Extraction",
+          "text": "Careful removal of broken, decayed or difficult teeth that cannot be taken out normally.",
+          "status": "Demo content - confirm with clinic"
+        },
+        {
+          "name": "Dental Implant Surgery",
+          "text": "Fixed implant replacement for missing teeth, planned after examination and X-ray.",
+          "status": "Clinic post mentions dental implants"
+        },
+        {
+          "name": "Jaw Swelling & Infection Care",
+          "text": "Assessment of jaw or facial swelling, gum infection and pain, with treatment or referral advice as needed.",
+          "status": "Demo content - confirm with clinic"
+        },
+        {
+          "name": "Oral Cyst & Lesion Assessment",
+          "text": "Examination of a lump, cyst or sore inside the mouth that is not healing, with X-ray and next-step advice.",
+          "status": "Demo content - confirm with clinic"
+        },
+        {
+          "name": "Oral Surgery Consultation",
+          "text": "Second opinion and clear treatment planning before any oral surgical procedure.",
+          "status": "Clinic post mentions maxillofacial surgery"
+        }
+      ],
+      "confirmNote": "Sub-services marked \"Demo content - confirm with clinic\" are general demo categories for design and will be confirmed with the clinic before launch."
+    },
+    {
+      "name": "Wisdom Tooth Extraction",
+      "category": "Oral & Maxillofacial Surgery",
+      "icon": "bone",
+      "slug": "wisdom-tooth-extraction",
+      "image": "images/wisdom-xray-model-demo.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image of a jaw model and panoramic X-ray used to plan wisdom tooth surgery",
+      "summary": "Careful surgical removal of painful or impacted wisdom teeth by an oral surgeon.",
+      "whoNeeds": "Wisdom tooth pain, swelling at the back of the jaw, repeated infection, or an impacted wisdom tooth on X-ray.",
+      "whatHappens": "After X-ray examination and local anaesthesia, the wisdom tooth is removed gently and the area is cleaned and protected.",
+      "aftercare": [
+        "Bite the gauze as instructed.",
+        "Eat soft, cool food for the first day.",
+        "Do not spit forcefully or smoke during healing."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For painful, tilted or half-erupted wisdom teeth at the back of the mouth.",
+      "doctor": "Dr. Tabassum Islam Toma",
+      "doctorSlug": "dr-tabassum-islam-toma"
+    },
+    {
+      "name": "Dental Implant",
+      "category": "Oral & Maxillofacial Surgery",
+      "icon": "anchor",
+      "slug": "dental-implant",
+      "image": "images/implant-planning-demo.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image of a dentist explaining a dental implant model to a patient",
+      "summary": "Fixed implant replacement for missing teeth, planned carefully after examination and X-ray.",
+      "whoNeeds": "One or more missing teeth, difficulty chewing, or a loose denture you want to replace with something fixed.",
+      "whatHappens": "After examination and digital X-ray, the implant is placed in the jaw bone, allowed to heal, then fitted with a natural-looking crown.",
+      "aftercare": [
+        "Follow the doctor's medicine and soft-diet advice.",
+        "Keep the area clean as instructed.",
+        "Attend every review visit until the crown is fitted."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For one or more missing teeth, when you want a fixed replacement.",
+      "doctor": "Dr. Tabassum Islam Toma",
+      "doctorSlug": "dr-tabassum-islam-toma"
+    },
+    {
+      "name": "Surgical Tooth Extraction",
+      "category": "Oral & Maxillofacial Surgery",
+      "icon": "shield-check",
+      "slug": "surgical-tooth-extraction",
+      "image": "images/real-operatory.webp",
+      "imageDemo": false,
+      "imageAlt": "Real photo of the clinic treatment room at Azan Specialized Dental Care",
+      "summary": "Careful surgical removal of broken, decayed or difficult teeth, with clear aftercare guidance.",
+      "whoFor": "For broken or badly decayed teeth that cannot be removed normally.",
+      "whoNeeds": "A tooth that is broken at the gum line, badly decayed, or stuck in a difficult position.",
+      "whatHappens": "After X-ray examination and proper anaesthesia, the surgeon removes the tooth gently, cleans the area and explains medicine, food and rest advice.",
+      "aftercare": [
+        "Bite on the gauze as instructed.",
+        "Avoid hot food and spitting for 24 hours.",
+        "Return if bleeding or swelling increases."
+      ],
+      "priceNote": "Price on consultation",
+      "doctor": "Dr. Tabassum Islam Toma",
+      "doctorSlug": "dr-tabassum-islam-toma",
+      "demoConfirm": true,
+      "confirmNote": "Demo service category for design - confirm with clinic before launch.",
+      "imageCaption": "Clinic treatment room — Clinic photo · Google Maps",
+      "imagePosition": "center"
+    },
+    {
+      "name": "Jaw Swelling & Infection Care",
+      "category": "Oral & Maxillofacial Surgery",
+      "icon": "heart-pulse",
+      "slug": "jaw-swelling-infection-care",
+      "image": "images/jaw-examination-demo.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image of a dentist gently examining a patient jaw",
+      "summary": "Assessment and care for jaw or facial swelling, gum infection and dental pain.",
+      "whoFor": "For jaw swelling, gum infection, or pain while opening the mouth.",
+      "whoNeeds": "Swelling of the jaw or face, a gum boil, fever with tooth pain, or difficulty opening the mouth. Seek urgent medical care first if breathing or swallowing is difficult.",
+      "whatHappens": "The doctor examines the swelling, takes a digital X-ray if needed, treats the dental cause where possible and advises medicine or referral if the case needs hospital care.",
+      "aftercare": [
+        "Take medicine exactly as advised.",
+        "Use cold compress on the cheek as instructed.",
+        "Come back quickly if swelling or fever increases."
+      ],
+      "priceNote": "Price on consultation",
+      "doctor": "Dr. Tabassum Islam Toma",
+      "doctorSlug": "dr-tabassum-islam-toma",
+      "demoConfirm": true,
+      "confirmNote": "Demo service category for design - confirm with clinic before launch."
+    },
+    {
+      "name": "Oral Cyst & Lesion Assessment",
+      "category": "Oral & Maxillofacial Surgery",
+      "icon": "scan-search",
+      "slug": "oral-cyst-lesion-assessment",
+      "image": "images/service-maxillofacial.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for oral cyst and lesion assessment",
+      "summary": "Examination of a lump, cyst or non-healing sore inside the mouth, with clear next-step advice.",
+      "whoFor": "For a lump, cyst or sore inside the mouth that is not healing.",
+      "whoNeeds": "A painless lump in the jaw or gum, a cyst seen on X-ray, or a mouth sore that does not heal within two weeks.",
+      "whatHappens": "The surgeon examines the area, reviews digital X-ray, explains possible causes in simple words and advises treatment, monitoring or referral for further tests as needed.",
+      "aftercare": [
+        "Do not press or try to open the lump yourself.",
+        "Keep the follow-up date given by the doctor.",
+        "Return sooner if it grows, bleeds or becomes painful."
+      ],
+      "priceNote": "Price on consultation",
+      "doctor": "Dr. Tabassum Islam Toma",
+      "doctorSlug": "dr-tabassum-islam-toma",
+      "demoConfirm": true,
+      "confirmNote": "Demo service category for design - confirm with clinic before launch."
+    },
+    {
+      "name": "Root Canal Treatment",
+      "category": "General Dentistry",
+      "icon": "activity",
+      "slug": "root-canal-treatment",
+      "image": "images/real-operatory.webp",
+      "imageDemo": false,
+      "imageAlt": "Real photo of the clinic treatment room at Azan Specialized Dental Care",
+      "summary": "Gentle root canal treatment with Apex Locator and Endomotor support to relieve pain and save your natural tooth.",
+      "whoNeeds": "Deep decay, severe tooth pain, pain on biting, or a tooth that keeps hurting at night.",
+      "whatHappens": "The doctor examines the tooth, removes infected pulp, cleans and seals the canals with modern endodontic equipment, then plans a filling or crown to protect the tooth.",
+      "aftercare": [
+        "Take medicine only as prescribed.",
+        "Avoid hard chewing on the treated tooth until restored.",
+        "Return for the planned filling or crown."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For deep decay or severe tooth pain, to save your natural tooth.",
+      "imageCaption": "Clinic treatment room — Clinic photo · Google Maps",
+      "imagePosition": "center"
+    },
+    {
+      "name": "Scaling & Polishing",
+      "category": "General Dentistry",
+      "icon": "brush",
+      "slug": "scaling-polishing",
+      "image": "images/real-operatory.webp",
+      "imageDemo": false,
+      "imageAlt": "Real photo of the clinic treatment room at Azan Specialized Dental Care",
+      "summary": "Professional cleaning to remove tartar and stains, polish teeth and keep gums healthy.",
+      "whoNeeds": "Tartar build-up, bleeding gums, bad breath, or stains that brushing cannot remove.",
+      "whatHappens": "Ultrasonic scaling removes tartar above and below the gum line, then polishing smooths and brightens the tooth surface.",
+      "aftercare": [
+        "Brush twice daily and floss regularly.",
+        "Avoid tobacco and very staining drinks.",
+        "Repeat professional cleaning every six months."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For tartar, stains, bleeding gums and bad breath.",
+      "imageCaption": "Clinic treatment room — Clinic photo · Google Maps",
+      "imagePosition": "center"
+    },
+    {
+      "name": "Digital X-ray (RVG)",
+      "category": "General Dentistry",
+      "icon": "scan-line",
+      "slug": "digital-x-ray-rvg",
+      "image": "images/real-operatory.webp",
+      "imageDemo": false,
+      "imageAlt": "Real photo of the clinic treatment room with handheld digital X-ray device at Azan Specialized Dental Care",
+      "summary": "Digital RVG X-ray for quick, clear diagnosis with much less radiation than film X-ray.",
+      "whoNeeds": "Hidden decay, root problems, impacted teeth, or before root canal, implant and surgical treatment.",
+      "whatHappens": "A small digital sensor captures the image in seconds and the doctor explains the finding on screen before planning treatment.",
+      "aftercare": [
+        "No special aftercare is needed.",
+        "Keep your report for future visits.",
+        "Ask the doctor to explain anything unclear."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For clear diagnosis before root canal, surgery or implant planning.",
+      "imageCaption": "Clinic treatment room — Clinic photo · Google Maps",
+      "imagePosition": "78% center"
+    },
+    {
+      "name": "Composite Filling & Smile Design",
+      "category": "Cosmetic & Smile",
+      "icon": "gem",
+      "slug": "composite-filling-smile-design",
+      "image": "images/service-composite.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Composite Filling & Smile Design",
+      "summary": "Tooth-coloured composite filling and smile design to rebuild chipped, broken or decayed front teeth naturally.",
+      "whoNeeds": "Chipped, fractured, decayed or uneven front teeth, or small gaps you want closed.",
+      "whatHappens": "The damaged part is cleaned and rebuilt layer by layer with tooth-coloured composite, shaped and polished to match your natural teeth.",
+      "aftercare": [
+        "Avoid biting very hard food with the filled tooth.",
+        "Brush and floss normally.",
+        "Visit if the filling feels high or rough."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For chipped, broken or decayed front teeth and smile repair."
+    },
+    {
+      "name": "Laser Filling",
+      "category": "Cosmetic & Smile",
+      "icon": "zap",
+      "slug": "laser-filling",
+      "image": "images/real-operatory.webp",
+      "imageDemo": false,
+      "imageAlt": "Real photo of the clinic treatment room and curing light at Azan Specialized Dental Care",
+      "summary": "Modern laser-assisted filling treatment for precise, comfortable restoration of decayed teeth.",
+      "whoNeeds": "Decayed teeth needing a precise, comfortable filling, as advised after examination.",
+      "whatHappens": "The decayed part is prepared with laser assistance and restored with tooth-coloured filling material, then polished smooth.",
+      "aftercare": [
+        "Avoid very hot food for a few hours.",
+        "Brush normally from the next day.",
+        "Visit if sensitivity does not settle."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For decayed teeth needing a precise, comfortable filling.",
+      "imageCaption": "Clinic treatment room — Clinic photo · Google Maps",
+      "imagePosition": "72% center"
+    },
+    {
+      "name": "Orthodontic Treatment",
+      "category": "Orthodontics & Kids",
+      "icon": "align-center-horizontal",
+      "slug": "orthodontic-treatment",
+      "image": "images/service-orthodontics.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Orthodontic Treatment",
+      "summary": "Braces and orthodontic treatment to straighten crooked, crowded or spaced teeth step by step.",
+      "whoNeeds": "Crooked, crowded, spaced or protruding teeth, or a bite that does not meet properly.",
+      "whatHappens": "The doctor studies your teeth and bite, fits braces or an orthodontic appliance, and adjusts it at regular visits until the teeth align.",
+      "aftercare": [
+        "Avoid very hard and sticky food.",
+        "Brush carefully around the braces.",
+        "Never miss an adjustment visit."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For crooked, crowded, gapped or misaligned teeth."
+    },
+    {
+      "name": "Pediatric Dentistry",
+      "category": "Orthodontics & Kids",
+      "icon": "baby",
+      "slug": "pediatric-dentistry",
+      "image": "images/service-pediatric.webp",
+      "imageDemo": true,
+      "imageAlt": "Demo image for Pediatric Dentistry",
+      "summary": "Gentle dental care for children - check-up, filling, fluoride and habit guidance in a friendly environment.",
+      "whoNeeds": "Children with tooth pain, cavities, broken milk teeth, or parents wanting a first friendly dental visit.",
+      "whatHappens": "The doctor examines the child's teeth gently, treats cavities with child-friendly methods, and guides parents on brushing and diet.",
+      "aftercare": [
+        "Help your child brush twice daily.",
+        "Limit sweets and sticky snacks.",
+        "Bring your child for regular six-month check-ups."
+      ],
+      "priceNote": "Price on consultation",
+      "whoFor": "For children who need gentle check-up, filling and habit guidance."
+    }
+  ],
+  "serviceCategories": {
+    "Oral & Maxillofacial Surgery": "Wisdom tooth surgery, surgical extraction, implants and jaw problem care by our Oral and Dental Surgeon.",
+    "General Dentistry": "Everyday treatment to stop pain, clean teeth and keep your natural teeth healthy.",
+    "Cosmetic & Smile": "Tooth-coloured repair and smile improvement that looks natural.",
+    "Orthodontics & Kids": "Braces for straighter teeth and gentle dental care for children."
+  },
+  "allServices": [
+    "Oral & Maxillofacial Surgery",
+    "Wisdom Tooth Extraction / Oral Surgery",
+    "Surgical Tooth Extraction",
+    "Dental Implants",
+    "Jaw Swelling & Infection Care",
+    "Oral Cyst & Lesion Assessment",
+    "General Dentistry",
+    "Root Canal & Restorations",
+    "Scaling & Polishing",
+    "Digital X-ray (RVG)",
+    "Preventive Care",
+    "Routine Check-up",
+    "Cosmetic Dentistry & Smile Makeovers",
+    "Composite Filling / Smile Design",
+    "Laser Filling",
+    "Orthodontic Treatments",
+    "Pediatric (Child) Dental Care",
+    "Female Doctor Availability for Women Patients",
+    "Tooth Extraction",
+    "Crown & Bridge",
+    "Denture",
+    "Teeth Whitening",
+    "Gum Treatment",
+    "Emergency Dental Care"
+  ],
+  "doctors": [
+    {
+      "slug": "dr-tabassum-islam-toma",
+      "name": "Dr. Tabassum Islam Toma",
+      "role": "Oral and Dental Surgeon, Chief Consultant",
+      "image": "images/real-dr-toma.webp",
+      "cardImage": null,
+      "bookable": true,
+      "service": null,
+      "qualifications": [
+        "BDS, University of Dhaka (per clinic post - to confirm)",
+        "Oral and Dental Surgeon",
+        "Chief Consultant, Azan Specialized Dental Care"
+      ],
+      "positions": [
+        "Chief Consultant at Azan Specialized Dental Care, Mohammadpur"
+      ],
+      "highlights": [
+        "Female oral and dental surgeon - comfortable care for women patients",
+        "Maxillofacial surgery, implant and wisdom tooth surgery focus"
+      ],
+      "expertise": [
+        "Maxillofacial Surgery",
+        "Dental Implant",
+        "Wisdom Tooth Extraction",
+        "Root Canal Treatment"
+      ],
+      "bio": "Dr. Tabassum Islam Toma is an oral and dental surgeon and the Chief Consultant at Azan Specialized Dental Care and Maxillo-facial surgery center in Dhaka Uddan, Mohammadpur. She focuses on comfortable, stress-free treatment and explains every step clearly before treatment starts.",
+      "imageAlt": "Dr. Tabassum Islam Toma in white coat at her clinic desk",
+      "imagePosition": "center 26%",
+      "imageDemo": false,
+      "profile": {
+        "consultationDays": "Every day · 9:00 AM - 10:00 PM",
+        "chamber": "Azan Specialized Dental Care and Maxillo-facial surgery center, Dhaka Uddan, Mohammadpur",
+        "specialtyFocus": [
+          "Maxillofacial Surgery",
+          "Dental Implant",
+          "Wisdom Tooth Extraction",
+          "Root Canal Treatment"
+        ],
+        "services": [
+          "Maxillofacial Surgery",
+          "Dental Implant",
+          "Wisdom Tooth Extraction",
+          "Root Canal Treatment",
+          "Composite Filling & Smile Design"
+        ]
+      },
+      "imageCaption": "Clinic photo — Facebook"
+    }
+  ],
+  "whyChoose": {
+    "eyebrow": "Why Choose Us",
+    "heading": "Why Patients Choose Azan Specialized Dental Care",
+    "intro": "Specialist surgical care, modern equipment and a female Chief Consultant - right here in Dhaka Uddan, Mohammadpur.",
+    "mainImage": {
+      "src": "images/real-operatory.webp",
+      "alt": "Real photo of the modern dental treatment room at Azan Specialized Dental Care",
+      "caption": "Our treatment room — Clinic photo · Google Maps",
+      "demo": false,
+      "position": "center"
+    },
+    "strip": [
+      {
+        "icon": "heart-handshake",
+        "title": "Female Chief Consultant",
+        "text": "Comfortable care for women patients by Dr. Tabassum Islam Toma."
+      },
+      {
+        "icon": "cpu",
+        "title": "Modern equipment",
+        "text": "RVG digital X-ray, Apex Locator, Endomotor and autoclave sterilisation."
+      },
+      {
+        "icon": "building",
+        "title": "Easy to find",
+        "text": "Beside Turag Model School, Dhaka Uddan, Mohammadpur."
+      }
+    ],
+    "highlights": [
+      {
+        "icon": "heart-handshake",
+        "title": "Comfortable, Stress-Free Visits",
+        "text": "We listen first, explain every step in simple words and treat you gently - so you feel calm and never afraid to ask questions.",
+        "points": [
+          "Clear explanation",
+          "Gentle, fear-free care",
+          "Female doctor available"
+        ],
+        "image": "images/real-clinician-desk.webp",
+        "imageAlt": "Real photo inside the clinic, clinician in white coat at the desk",
+        "imageCaption": "Clinic photo — Facebook",
+        "imageDemo": false,
+        "imagePosition": "center 30%"
+      },
+      {
+        "icon": "cpu",
+        "title": "Modern Technology Treatment",
+        "text": "Digital RVG X-ray, Apex Locator and Endomotor root canal support, and autoclave sterilisation for safe, accurate treatment.",
+        "points": [
+          "RVG digital X-ray",
+          "Apex Locator & Endomotor",
+          "Autoclave sterilisation"
+        ],
+        "image": "images/real-operatory.webp",
+        "imageAlt": "Real photo of the clinic treatment room with dental unit and handheld X-ray device",
+        "imageCaption": "Clinic photo — Google Maps",
+        "imageDemo": false,
+        "imagePosition": "center"
+      }
+    ],
+    "cards": [
+      {
+        "icon": "heart-handshake",
+        "title": "Female Doctor Care",
+        "text": "Many women patients prefer a female doctor. Our Chief Consultant is a female oral and dental surgeon.",
+        "services": [
+          "Oral & Maxillofacial Surgery"
+        ],
+        "bookService": "Oral & Maxillofacial Surgery",
+        "image": "images/real-dr-toma.webp",
+        "imageAlt": "Dr. Tabassum Islam Toma at her clinic desk",
+        "imageDemo": false,
+        "imageCaption": "Clinic photo — Facebook",
+        "imagePosition": "center 26%"
+      },
+      {
+        "icon": "cpu",
+        "title": "Modern Equipment",
+        "text": "RVG digital X-ray, Apex Locator and Endomotor help us diagnose and treat accurately and comfortably.",
+        "services": [
+          "Digital X-ray (RVG)",
+          "Root Canal Treatment"
+        ],
+        "bookService": "Digital X-ray (RVG)",
+        "image": "images/real-operatory.webp",
+        "imageAlt": "Real photo of the clinic treatment room and equipment",
+        "imageDemo": false,
+        "imageCaption": "Clinic photo — Google Maps",
+        "imagePosition": "center"
+      },
+      {
+        "icon": "shield-check",
+        "title": "Autoclave Sterilisation",
+        "text": "Instruments are sterilised in an autoclave, so every patient is treated with clean, safe instruments.",
+        "services": [
+          "Scaling & Polishing"
+        ],
+        "bookService": "Scaling & Polishing",
+        "image": "images/why-sterilisation.webp",
+        "imageAlt": "Demo image of a clean dental treatment room",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      },
+      {
+        "icon": "sun",
+        "title": "Open Every Day",
+        "text": "Open every day from 9:00 AM to 10:00 PM, so you can visit before or after work and school.",
+        "services": [
+          "Root Canal Treatment"
+        ],
+        "bookService": "Root Canal Treatment",
+        "image": "images/why-open-daily.webp",
+        "imageAlt": "Demo image of a dental clinic reception",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      },
+      {
+        "icon": "building",
+        "title": "Beside Turag Model School",
+        "text": "Easy to find in Dhaka Uddan, Mohammadpur - right beside Turag Model School.",
+        "services": [
+          "Pediatric Dentistry"
+        ],
+        "bookService": "Pediatric Dentistry",
+        "image": "images/real-signboard.webp",
+        "imageAlt": "Real photo of the illuminated clinic signboard at night",
+        "imageDemo": false,
+        "imageCaption": "Clinic photo — Google Maps",
+        "imagePosition": "center",
+        "imageFit": "contain"
+      },
+      {
+        "icon": "message",
+        "title": "Community Recommended",
+        "text": "Neighbours in Mohammadpur and Bosila Facebook groups recommend us when people ask for a good dentist.",
+        "services": [
+          "Composite Filling & Smile Design"
+        ],
+        "bookService": "Composite Filling & Smile Design",
+        "image": "images/why-community.webp",
+        "imageAlt": "Demo image of a happy dental patient smile",
+        "imageDemo": true,
+        "imageCaption": "Demo image"
+      }
+    ]
+  },
+  "results": {
+    "eyebrow": "Smile Results",
+    "title": "Smile makeover results",
+    "text": "Composite filling and smile design can rebuild chipped or uneven front teeth into a natural, confident smile. This is a demo result image - real patient results will be added with patient permission before launch.",
+    "image": "images/smile-result-demo.webp",
+    "imageAlt": "Demo image of a bright healthy smile after cosmetic dental treatment",
+    "caption": "Demo image - not a real patient of this clinic.",
+    "service": "Composite Filling & Smile Design",
+    "note": "Results vary from person to person. Your final result is confirmed after examination. Demo image shown for design only.",
+    "beforeTitle": "Before",
+    "beforeText": "Chipped, uneven or decayed front teeth",
+    "afterTitle": "After",
+    "afterText": "Natural-looking composite smile design",
+    "bookLabel": "Book Smile Design"
+  },
+  "reviews": {
+    "note": "Our neighbours recommend us in Mohammadpur and Bosila community groups. Follow us on Facebook for clinic updates and patient stories.",
+    "facebookFollowers": "895",
+    "communityItems": [
+      {
+        "text": "Recommended in Mohammadpur community groups when people asked for an experienced dentist in the area.",
+        "source": "Facebook community group, August 2026"
+      },
+      {
+        "text": "Mentioned among recommended clinics in a Mohammadpur budget-dentist discussion.",
+        "source": "Facebook community group, September 2026"
+      },
+      {
+        "text": "Recommended for patients looking for a good female dentist in Mohammadpur / Dhaka Uddan.",
+        "source": "Mohammadpur / Bosila community group, October 2026"
+      }
+    ],
+    "commentItems": [
+      {
+        "text": "Apne onek valo treatment koren (You treat very well).",
+        "source": "Facebook comment on clinic treatment reel, May 2026"
+      },
+      {
+        "text": "What an artist, mashallah.",
+        "source": "Facebook comment on smile design case, June 2026"
+      }
+    ],
+    "demoItems": [
+      {
+        "name": "Demo Patient A",
+        "service": "Root Canal Treatment",
+        "stars": 5,
+        "text": "Demo review: treatment steps and aftercare were explained before starting, so there were no surprises."
+      },
+      {
+        "name": "Demo Patient B",
+        "service": "Scaling & Polishing",
+        "stars": 5,
+        "text": "Demo review: clean clinic in Dhaka Uddan, clear opening hours, and booking was simple."
+      },
+      {
+        "name": "Demo Patient C",
+        "service": "Wisdom Tooth Extraction",
+        "stars": 4,
+        "text": "Demo review: the surgery was explained clearly and recovery guidance was helpful."
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "src": "images/real-signboard.webp",
+      "caption": "Clinic signboard at night — Clinic photo · Google Maps",
+      "category": "Exterior",
+      "source": "Clinic photo — Google Maps",
+      "demo": false,
+      "fit": "contain",
+      "alt": "Real photo of the illuminated Azan Specialized Dental Care signboard at night"
+    },
+    {
+      "src": "images/real-operatory.webp",
+      "caption": "Our treatment room — Clinic photo · Google Maps",
+      "category": "Clinic",
+      "source": "Clinic photo — Google Maps",
+      "demo": false,
+      "alt": "Real photo of the modern dental treatment room at the clinic"
+    },
+    {
+      "src": "images/real-dr-toma.webp",
+      "caption": "Dr. Tabassum Islam Toma at the clinic — Clinic photo · Facebook",
+      "category": "Doctor & Team",
+      "source": "Clinic photo — Facebook",
+      "demo": false,
+      "position": "center 26%",
+      "alt": "Dr. Tabassum Islam Toma in white coat at her clinic desk"
+    },
+    {
+      "src": "images/real-clinician-desk.webp",
+      "caption": "Inside the clinic — Clinic photo · Facebook",
+      "category": "Doctor & Team",
+      "source": "Clinic photo — Facebook",
+      "demo": false,
+      "position": "center 30%",
+      "alt": "Real photo inside the clinic, clinician in white coat at the desk"
+    },
+    {
+      "src": "images/real-logo.webp",
+      "caption": "Clinic logo — Clinic photo · Facebook",
+      "category": "Clinic",
+      "source": "Clinic photo — Facebook",
+      "demo": false,
+      "fit": "contain",
+      "alt": "Azan Specialized Dental Care and Maxillofacial Surgery Center logo"
+    },
+    {
+      "src": "images/real-seminar.webp",
+      "caption": "Scientific seminar, Oral and Maxillo-facial surgery Dept, Shaheed Suhrawardy Medical College — Clinic photo · Facebook",
+      "category": "Clinic",
+      "source": "Clinic photo — Facebook",
+      "demo": false,
+      "position": "center 62%",
+      "alt": "Group photo at a scientific seminar of the Oral and Maxillo-facial surgery department, Shaheed Suhrawardy Medical College"
+    },
+    {
+      "src": "images/maxillofacial-consult-demo.webp",
+      "caption": "Maxillofacial consultation (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a dentist explaining jaw treatment with a teeth model and panoramic X-ray"
+    },
+    {
+      "src": "images/about-smile-care-demo.webp",
+      "caption": "Gentle treatment (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a female dentist with a smiling patient"
+    },
+    {
+      "src": "images/gallery-clinic-1.webp",
+      "caption": "Clinic interior (demo image)",
+      "category": "Clinic",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a modern dental clinic interior"
+    },
+    {
+      "src": "images/about-reception-demo.webp",
+      "caption": "Reception area (demo image)",
+      "category": "Clinic",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a bright dental clinic reception and waiting area"
+    },
+    {
+      "src": "images/about-operatory-demo.webp",
+      "caption": "Treatment room (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a modern blue dental treatment room"
+    },
+    {
+      "src": "images/wisdom-xray-model-demo.webp",
+      "caption": "Wisdom tooth X-ray planning (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a jaw model and panoramic X-ray for wisdom tooth planning"
+    },
+    {
+      "src": "images/gallery-results-1.webp",
+      "caption": "Bright smile result (demo image)",
+      "category": "Results",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a bright smile"
+    },
+    {
+      "src": "images/gallery-doctor-1.webp",
+      "caption": "Doctor portrait (demo image)",
+      "category": "Doctor & Team",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a female dental surgeon"
+    },
+    {
+      "src": "images/gallery-clinic-3.webp",
+      "caption": "Waiting area (demo image)",
+      "category": "Clinic",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a clinic waiting area"
+    },
+    {
+      "src": "images/gallery-treatment-3.webp",
+      "caption": "Professional cleaning (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of professional dental cleaning"
+    },
+    {
+      "src": "images/gallery-results-2.webp",
+      "caption": "Braces smile (demo image)",
+      "category": "Results",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a smile with braces"
+    },
+    {
+      "src": "images/gallery-doctor-2.webp",
+      "caption": "Doctor in clinic (demo image)",
+      "category": "Doctor & Team",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a dentist in clinic"
+    },
+    {
+      "src": "images/gallery-exterior-1.webp",
+      "caption": "Clinic area view (demo image)",
+      "category": "Exterior",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of the clinic area"
+    },
+    {
+      "src": "images/gallery-exterior-2.webp",
+      "caption": "Clinic entrance area (demo image)",
+      "category": "Exterior",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a clinic entrance area"
+    },
+    {
+      "src": "images/implant-planning-demo.webp",
+      "caption": "Implant treatment planning (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a dentist explaining a dental implant model"
+    },
+    {
+      "src": "images/jaw-examination-demo.webp",
+      "caption": "Jaw examination (demo image)",
+      "category": "Treatment",
+      "source": "Demo image",
+      "demo": true,
+      "alt": "Demo image of a dentist gently examining a patient jaw"
+    }
+  ],
+  "galleryNote": "Real clinic photos from Google Maps and the clinic Facebook profile are shown first with source captions. Images labelled Demo image are demo images for design and will be replaced with the clinic's own before launch.",
+  "faq": [
+    {
+      "q": "Where is Azan Specialized Dental Care and Maxillo-facial surgery center located?",
+      "a": "We are at House 102, Turag 1 No Road, Dhaka Uddan, Mohammadpur, Dhaka-1207 - beside Turag Model School. Tap Get Directions on the map and Google Maps will guide you to the clinic."
+    },
+    {
+      "q": "What are your opening hours?",
+      "a": "We are open every day from 9:00 AM to 10:00 PM. Please call 01685-473530 to confirm your serial before visiting."
+    },
+    {
+      "q": "How do I book an appointment?",
+      "a": "Fill in the appointment form on this website and send the ready WhatsApp message, or simply call 01685-473530. The clinic will confirm your serial."
+    },
+    {
+      "q": "Is there a female doctor?",
+      "a": "Yes. Our Chief Consultant, Dr. Tabassum Islam Toma, is a female oral and dental surgeon, so women patients can be treated comfortably."
+    },
+    {
+      "q": "Do you treat children?",
+      "a": "Yes, we provide pediatric dental care for children, including check-up, filling and guidance for parents on brushing and diet."
+    },
+    {
+      "q": "Do you do root canal treatment?",
+      "a": "Yes. We use Apex Locator and Endomotor equipment for accurate, comfortable root canal treatment to save your natural tooth."
+    },
+    {
+      "q": "Do you provide dental implants?",
+      "a": "Yes, dental implant treatment is available after examination and digital X-ray planning. The doctor will explain the steps and cost clearly before starting."
+    },
+    {
+      "q": "What is the cost of treatment?",
+      "a": "Treatment cost depends on your individual case, so it is confirmed by the clinic after examination. Please call 01685-473530 or book a consultation to know your exact cost."
+    },
+    {
+      "q": "Do you have digital X-ray?",
+      "a": "Yes, we use RVG digital X-ray for quick, clear diagnosis with much less radiation than traditional film X-ray."
+    },
+    {
+      "q": "Can you remove a painful wisdom tooth?",
+      "a": "Yes. Wisdom tooth extraction and oral surgery are done by our oral and dental surgeon after X-ray examination."
+    },
+    {
+      "q": "How often should I clean my teeth professionally?",
+      "a": "Professional scaling and polishing every six months keeps tartar, stains and gum disease under control, along with twice-daily brushing."
+    },
+    {
+      "q": "How can I contact the clinic?",
+      "a": "Call 01685-473530, send an appointment request from this website, or message us on our Facebook page. We are open every day, 9:00 AM to 10:00 PM."
+    }
+  ],
+  "googleMap": {
+    "embedUrl": "https://www.google.com/maps?q=23.7657875,90.3432424&z=17&output=embed",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=23.7657875,90.3432424",
+    "searchUrl": "https://www.google.com/maps/search/?api=1&query=Azan+Specialized+Dental+Care+and+Maxillo-facial+surgery+center&query_place_id=2701208236997509",
+    "listingUrl": "https://www.google.com/maps/search/?api=1&query=Azan+Specialized+Dental+Care+and+Maxillo-facial+surgery+center&query_place_id=2701208236997509",
+    "latitude": 23.7657875,
+    "longitude": 90.3432424
+  },
+  "social": {
+    "facebook": [
+      {
+        "name": "Azan Specialized Dental Care and Maxillo-facial surgery center",
+        "handle": "facebook.com/profile.php?id=61572163353112",
+        "url": "https://www.facebook.com/profile.php?id=61572163353112",
+        "note": "895 followers. Clinic updates, treatment reels and appointment information.",
+        "followersDisplay": "895 followers",
+        "sub": "Community recommended · Clinic updates and treatment reels",
+        "image": "images/real-signboard.webp",
+        "imageAlt": "Real photo of the illuminated clinic signboard at night",
+        "imageCaption": "Clinic photo — Google Maps",
+        "logo": "images/real-logo.webp"
+      }
+    ],
+    "note": "Official Facebook profile: 895 followers. No official Instagram, YouTube or TikTok found."
+  },
+  "bookingSteps": [
+    {
+      "step": "1",
+      "title": "Choose service & doctor",
+      "text": "Pick your treatment, preferred doctor, date and time in the form."
+    },
+    {
+      "step": "2",
+      "title": "Send WhatsApp request",
+      "text": "The form prepares a ready WhatsApp message - just press send."
+    },
+    {
+      "step": "3",
+      "title": "Clinic confirms your serial",
+      "text": "The clinic replies and confirms your appointment time."
+    }
+  ],
+  "demoData": {
+    "note": "Verified clinic data, real clinic photos and demo data are separated. Real photos are captioned with their source (Google Maps/Facebook). Every demo item below is labelled Demo on the website and must be replaced or confirmed by Azan Specialized Dental Care and Maxillo-facial surgery center before launch.",
+    "items": [
+      "Real clinic photos added 26 Dec 2026 from Google Maps (signboard, treatment room) and Facebook (logo, Dr. Tabassum Islam Toma, clinic desk photo, scientific seminar photo), each captioned with its source. Facebook cover photo download failed (403 on all variants) - not used or hotlinked. Remaining images (smile result, blog, some service/why/gallery images) are labelled demo images.",
+      "Demo patient stories (3) labelled Demo review, shown separately from community recommendations. No Google rating exists - none is shown.",
+      "Demo blog articles (9) based on clinic Facebook post topics and general dental care.",
+      "Service descriptions, who-needs, what-happens and aftercare text are general demo content.",
+      "Full service list completed to 21 names for design; last items (Tooth Extraction, Crown & Bridge, Denture, Teeth Whitening, Gum Treatment, Emergency Dental Care) to confirm with clinic - clinic posts claim 20+ services.",
+      "WhatsApp booking route 8801685473530 is unverified demo route; second number seen in a graphic is not shown anywhere.",
+      "No prices shown - Price on consultation everywhere.",
+      "New maxillofacial demo images (4, generated 26 Dec 2026): maxillofacial-consult-demo.webp, wisdom-xray-model-demo.webp, implant-planning-demo.webp, jaw-examination-demo.webp - labelled Demo image, people unnamed, not photos of the clinic or Dr. Toma.",
+      "Surgical Tooth Extraction, Jaw Swelling & Infection Care and Oral Cyst & Lesion Assessment are demo service categories - confirm with clinic before launch. No hospital/OT/trauma/cancer care is claimed."
+    ]
+  },
+  "imageSources": {
+    "monirSuppliedDemo": [
+      "about-treatment-demo.webp (supplied by Monir 26 Dec 2026 for About Us, optimised WebP; not verified as Azan clinic/doctor, labelled Demo image)",
+      "about-reception-demo.webp (supplied by Monir 26 Dec 2026; right wall cropped out to remove another clinic signage/logo; labelled Demo image)",
+      "about-operatory-demo.webp (supplied by Monir 26 Dec 2026, modern blue operatory; labelled Demo image)",
+      "about-smile-care-demo.webp (supplied by Monir 26 Dec 2026; bottom cropped to remove sparkle watermark; labelled Demo image)"
+    ],
+    "demoGenerated": [
+      "hero-dentist-cutout.webp",
+      "doctor-demo.webp",
+      "clinic-interior-demo.webp",
+      "about-clinic-demo.webp",
+      "smile-result-demo.webp",
+      "treatment-demo.webp",
+      "why-main.webp",
+      "why-female-doctor.webp",
+      "why-equipment.webp",
+      "why-location.webp",
+      "service-maxillofacial.webp",
+      "service-composite.webp",
+      "service-xray.webp",
+      "gallery-clinic-1.webp",
+      "gallery-clinic-3.webp",
+      "gallery-results-1.webp",
+      "gallery-doctor-1.webp",
+      "gallery-doctor-2.webp",
+      "gallery-exterior-1.webp",
+      "blog-wisdom.webp",
+      "blog-xray.webp",
+      "blog-composite.webp",
+      "maxillofacial-consult-demo.webp (generated 26 Dec 2026)",
+      "wisdom-xray-model-demo.webp (generated 26 Dec 2026)",
+      "implant-planning-demo.webp (generated 26 Dec 2026)",
+      "jaw-examination-demo.webp (generated 26 Dec 2026)"
+    ],
+    "demoGeneric": [
+      "service-root-canal.webp",
+      "service-implant.webp",
+      "service-orthodontics.webp",
+      "service-wisdom.webp",
+      "service-scaling.webp",
+      "service-pediatric.webp",
+      "service-laser.webp",
+      "why-sterilisation.webp",
+      "why-open-daily.webp",
+      "why-community.webp",
+      "gallery-clinic-2.webp",
+      "gallery-treatment-1.webp",
+      "gallery-treatment-2.webp",
+      "gallery-treatment-3.webp",
+      "gallery-results-2.webp",
+      "gallery-exterior-2.webp",
+      "blog-root-canal.webp",
+      "blog-implant.webp",
+      "blog-braces.webp",
+      "blog-scaling.webp",
+      "blog-pediatric.webp",
+      "blog-checkup.webp"
+    ],
+    "realClinicPhotos": [
+      "real-signboard.webp - Google Maps night signboard (A-signboard-maps.jpg 1600x1200), cropped to sign band so people below are excluded; used in About Mission, Why Choose location card, gallery, Social/Facebook card, Contact/Map figure.",
+      "real-operatory.webp - Google Maps empty modern operatory (B-operatory-maps.jpg 1600x1200); used in Hero, About Vision, Why Choose main/highlight/equipment card, gallery, selected service detail pages, Results treatment figure.",
+      "real-logo.webp - Facebook profile logo (D-logo-facebook.jpg 565x560); navbar/footer round logo, gallery, Social card; favicon.png cropped from same logo.",
+      "real-dr-toma.webp - Facebook 14 Oct 2026 (E-dr-toma-desk-facebook.jpg 1536x2048), certificate identifies Dr. Tabassum Islam Toma; About left image, Doctors card + single page, Why Choose female doctor card, gallery.",
+      "real-clinician-desk.webp - Facebook 14 Oct 2026 (F-clinician-desk-facebook.jpg 1536x2048), cropped above the notebook so handwritten text is not prominent; unnamed use only - About Why Choose Us card, Why Choose highlight, gallery.",
+      "real-seminar.webp - Facebook 18 Aug 2026 (G-seminar-facebook.jpg 1280x826), scientific seminar, Oral and Maxillo-facial surgery Dept, Shaheed Suhrawardy Medical College - not clinic team, captioned accurately in gallery.",
+      "Facebook cover photo (C) - download failed with 403 on all variants; not used and not hotlinked. Signboard/logo used in Social instead."
+    ],
+    "realPhotoNote": "Originals kept in images/real/ with sources/dates/assignments in images/real/README.md. Optimised WebP copies in client/public/images/real-*.webp."
+  }
+}

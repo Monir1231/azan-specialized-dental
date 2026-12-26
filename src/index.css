@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0866d9;
+  --color-secondary: #247fe5;
+  --color-darkblue: #0b2b59;
+  --color-navy: #061d45;
+  --color-lightblue: #eaf4ff;
+  --color-softbg: #f5f9ff;
+  --color-sectionbg: #edf5ff;
+  --color-footerbg: #071f49;
+  --color-heading: #10264a;
+  --color-body: #53647d;
+  --color-muted: #78879c;
+  --color-borderblue: #dfeaf7;
+  --color-whatsapp: #22a855;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --shadow-soft: 0 18px 45px rgba(15, 75, 145, 0.10);
+  --shadow-card: 0 8px 28px rgba(15, 75, 145, 0.08);
+}
+
+:root { --site-max-width: 1280px; }
+html { scroll-behavior: smooth; }
+/* Whole website content cap: never wider than 1280px, centered on large screens.
+   Section background bands may stay full-width; their inner content uses this. */
+.site-container { width: 100%; max-width: var(--site-max-width); margin-inline: auto; }
+.floating-whatsapp { right: max(1.5rem, calc((100vw - var(--site-max-width)) / 2 + 1.5rem)); }
+body { font-family: var(--font-body); color: var(--color-body); background: #fff; overflow-x: clip; }
+img, iframe, video { max-width: 100%; }
+h1, h2, h3 { overflow-wrap: break-word; }
+h1, h2, h3, h4, .font-display { font-family: var(--font-display); color: var(--color-heading); }
+::selection { background: #0866d9; color: #fff; }
+.blue-gradient { background: linear-gradient(120deg, #0866d9, #55a5f5); }
+.hero-gradient { background: linear-gradient(115deg, #eaf4ff 0%, #f5f9ff 55%, #ffffff 100%); }
+input, select, textarea { outline: none; }
+input:focus, select:focus, textarea:focus { border-color: #0866d9 !important; box-shadow: 0 0 0 3px rgba(8,102,217,.15); }
+/* ---- Mobile text position + smooth motion + button hover polish ---- */
+html { scroll-padding-top: 5.5rem; scroll-padding-bottom: 6rem; }
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; overflow-wrap: break-word; }
+a, button, summary { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(8, 102, 217, .55); outline-offset: 2px;
+}
+
+/* Buttons: darker hover colour, lift, clear tap (:active) state */
+.btn-primary, .blue-gradient {
+  background: linear-gradient(120deg, #0866d9, #55a5f5);
+  transition: background .25s ease, filter .25s ease, box-shadow .25s ease, transform .2s ease;
+}
+.btn-primary:hover, .blue-gradient:hover {
+  background: linear-gradient(120deg, #0550ad, #1b6fd0);
+  filter: none;
+  box-shadow: 0 14px 30px rgba(8, 80, 170, .32);
+  transform: translateY(-1px);
+}
+.btn-primary:active, .blue-gradient:active {
+  background: linear-gradient(120deg, #04458f, #155cae);
+  transform: translateY(0) scale(.98);
+}
+.btn-whatsapp, .bg-whatsapp {
+  background-color: #1f9d4d;
+  transition: background-color .25s ease, box-shadow .25s ease, transform .2s ease;
+}
+.btn-whatsapp:hover, .bg-whatsapp:hover {
+  background-color: #157a38;
+  filter: none;
+  box-shadow: 0 14px 30px rgba(21, 122, 56, .32);
+  transform: translateY(-1px);
+}
+.btn-whatsapp:active, .bg-whatsapp:active { background-color: #0f662e; transform: translateY(0) scale(.98); }
+.btn-outline,
+a[class*="border-primary"], button[class*="border-primary"] {
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease, transform .2s ease;
+}
+.btn-outline:hover,
+a[class*="border-primary"]:hover, button[class*="border-primary"]:hover {
+  background-color: #0866d9; border-color: #0866d9; color: #fff;
+  box-shadow: 0 12px 26px rgba(8, 80, 170, .28);
+  transform: translateY(-1px);
+}
+.btn-outline:active,
+a[class*="border-primary"]:active, button[class*="border-primary"]:active {
+  background-color: #0550ad; border-color: #0550ad; color: #fff; transform: translateY(0) scale(.98);
+}
+a[class*="bg-[#1877f2]"] { transition: filter .25s ease, box-shadow .25s ease, transform .2s ease; }
+a[class*="bg-[#1877f2]"]:hover { filter: brightness(.88); transform: translateY(-1px); box-shadow: 0 14px 30px rgba(24, 119, 242, .32); }
+a[class*="bg-[#1877f2]"]:active { filter: brightness(.8); transform: translateY(0) scale(.98); }
+footer a { transition: color .2s ease, transform .2s ease; }
+@media (hover: hover) { footer nav a:hover, footer li a:hover { transform: translateX(3px); } }
+
+/* Smooth scroll reveal (fade-up), staggered inside grids */
+.reveal {
+  opacity: 0; transform: translateY(24px);
+  transition: opacity .7s cubic-bezier(.22, 1, .36, 1), transform .7s cubic-bezier(.22, 1, .36, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible { opacity: 1; transform: none; will-change: auto; }
+.grid > .reveal:nth-child(2) { transition-delay: .06s; }
+.grid > .reveal:nth-child(3) { transition-delay: .12s; }
+.grid > .reveal:nth-child(4) { transition-delay: .18s; }
+.grid > .reveal:nth-child(n+5) { transition-delay: .24s; }
+
+/* Card hover lift everywhere (desktop pointers only, no mobile jank) */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  main article { transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease; }
+  main article:hover { transform: translateY(-4px); box-shadow: 0 18px 45px rgba(15, 75, 145, .14); }
+  main figure img { transition: transform .6s cubic-bezier(.22, 1, .36, 1); }
+}
+details summary { transition: color .2s ease; }
+details summary:hover { color: #0866d9; }
+details[open ] > p { animation: faq-in .35s ease; }
+@keyframes faq-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .grid > .reveal { transition-delay: 0s; }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+  .btn-primary:hover, .blue-gradient:hover, .btn-whatsapp:hover, .bg-whatsapp:hover,
+  .btn-outline:hover, main article:hover { transform: none; }
+}

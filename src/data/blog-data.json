@@ -1,0 +1,358 @@
+{
+  "note": "Demo articles based on the clinic's Facebook post topics and general dental care information. The clinic will replace them with its own content before launch. This is general information, not medical advice for your specific case.",
+  "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+  "articles": [
+    {
+      "slug": "root-canal-treatment-signs",
+      "title": "Root Canal Treatment: Signs You May Need One",
+      "category": "Root Canal",
+      "excerpt": "Lingering tooth pain, sensitivity that does not settle, or pain when biting can point to a problem inside the tooth. Here is how root canal treatment helps save a natural tooth.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-root-canal.webp",
+      "imageAlt": "Demo image for Root Canal Treatment: Signs You May Need One",
+      "imageDemo": true,
+      "service": "Root Canal Treatment",
+      "sections": [
+        {
+          "heading": "What happens inside a painful tooth",
+          "paragraphs": [
+            "Inside every tooth is a soft tissue called the pulp, which contains nerves and blood vessels. Deep decay, a crack or a heavy filling can infect this pulp and cause severe pain."
+          ],
+          "list": []
+        },
+        {
+          "heading": "How root canal treatment helps",
+          "paragraphs": [
+            "The infected pulp is removed, the canals are cleaned and sealed, and the tooth is restored with a filling or crown. Modern Apex Locator and Endomotor equipment makes the treatment accurate and comfortable."
+          ],
+          "list": [
+            "Relieves severe tooth pain",
+            "Saves your natural tooth",
+            "Prevents infection spreading"
+          ]
+        },
+        {
+          "heading": "When to visit",
+          "paragraphs": [
+            "Visit promptly if pain keeps you awake at night, sensitivity lasts long after hot or cold food, or biting hurts. Early treatment is simpler and saves more of the tooth."
+          ],
+          "list": []
+        }
+      ]
+    },
+    {
+      "slug": "dental-implant-care-guide",
+      "title": "Dental Implants: A Simple Guide for Missing Teeth",
+      "category": "Implant",
+      "excerpt": "A dental implant is a fixed replacement for a missing tooth that looks, feels and works like your own. Here is what to expect before, during and after implant treatment.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-implant.webp",
+      "imageAlt": "Demo image for Dental Implants: A Simple Guide for Missing Teeth",
+      "imageDemo": true,
+      "service": "Dental Implant",
+      "sections": [
+        {
+          "heading": "Why replace a missing tooth",
+          "paragraphs": [
+            "A missing tooth makes chewing difficult and lets neighbouring teeth drift. An implant fills the gap without cutting healthy neighbouring teeth."
+          ],
+          "list": []
+        },
+        {
+          "heading": "What happens during treatment",
+          "paragraphs": [
+            "After examination and digital X-ray, the implant is placed in the jaw bone and left to heal. A natural-looking crown is then fitted on top."
+          ],
+          "list": [
+            "Examination and X-ray planning",
+            "Implant placement",
+            "Healing period",
+            "Crown fitting"
+          ]
+        },
+        {
+          "heading": "Caring for your implant",
+          "paragraphs": [
+            "Brush and floss daily, avoid smoking, and attend regular check-ups so the implant stays healthy for many years."
+          ],
+          "list": []
+        }
+      ]
+    },
+    {
+      "slug": "braces-orthodontics-guide",
+      "title": "Braces and Orthodontics: Straightening Your Smile",
+      "category": "Orthodontics",
+      "excerpt": "Crooked, crowded or spaced teeth can affect confidence and bite. Orthodontic treatment straightens teeth step by step - here is how it works.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-braces.webp",
+      "imageAlt": "Demo image for Braces and Orthodontics: Straightening Your Smile",
+      "imageDemo": true,
+      "service": "Orthodontic Treatment",
+      "sections": [
+        {
+          "heading": "Who needs orthodontics",
+          "paragraphs": [
+            "Orthodontics helps with crooked, crowded, spaced or protruding teeth and bite problems, for both teenagers and adults."
+          ],
+          "list": []
+        },
+        {
+          "heading": "What to expect",
+          "paragraphs": [
+            "Braces apply gentle pressure to move teeth gradually. You will visit regularly for adjustments and guidance on cleaning around the braces."
+          ],
+          "list": [
+            "Avoid hard and sticky food",
+            "Brush carefully after meals",
+            "Never miss adjustment visits"
+          ]
+        },
+        {
+          "heading": "After braces",
+          "paragraphs": [
+            "A retainer keeps your new smile in place. Wearing it as instructed protects your result."
+          ],
+          "list": []
+        }
+      ]
+    },
+    {
+      "slug": "wisdom-tooth-extraction-recovery",
+      "title": "Wisdom Tooth Pain: When Removal Helps",
+      "category": "Oral Surgery",
+      "excerpt": "Pain and swelling at the back of the jaw often come from a wisdom tooth that has no space to grow. Here is when removal is the right answer.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-wisdom.webp",
+      "imageAlt": "Demo image for Wisdom Tooth Pain: When Removal Helps",
+      "imageDemo": true,
+      "service": "Wisdom Tooth Extraction",
+      "sections": [
+        {
+          "heading": "Signs of a problem wisdom tooth",
+          "paragraphs": [
+            "Repeated pain, swelling, bad taste, difficulty opening the mouth, or food trapping at the back teeth can signal an impacted wisdom tooth."
+          ],
+          "list": []
+        },
+        {
+          "heading": "How removal works",
+          "paragraphs": [
+            "After digital X-ray examination, the tooth is removed under local anaesthesia by an oral surgeon, with sterile protocol and clear recovery guidance."
+          ],
+          "list": []
+        },
+        {
+          "heading": "Recovery tips",
+          "paragraphs": [
+            "Bite the gauze as instructed, eat soft cool food, avoid forceful spitting, and take medicine only as prescribed."
+          ],
+          "list": [
+            "Soft diet for the first day",
+            "Cold compress for swelling",
+            "Return if bleeding continues"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "professional-cleaning-scaling",
+      "title": "Scaling and Polishing: Why Professional Cleaning Matters",
+      "category": "Preventive Care",
+      "excerpt": "Brushing cannot remove hardened tartar. Professional scaling and polishing every six months keeps gums healthy and breath fresh.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-scaling.webp",
+      "imageAlt": "Demo image for Scaling and Polishing: Why Professional Cleaning Matters",
+      "imageDemo": true,
+      "service": "Scaling & Polishing",
+      "sections": [
+        {
+          "heading": "What is tartar",
+          "paragraphs": [
+            "Plaque that is not removed hardens into tartar, which irritates gums and causes bleeding and bad breath."
+          ],
+          "list": []
+        },
+        {
+          "heading": "What happens during cleaning",
+          "paragraphs": [
+            "Ultrasonic scaling removes tartar above and below the gum line, then polishing smooths the teeth so plaque sticks less easily."
+          ],
+          "list": []
+        },
+        {
+          "heading": "Keep the result",
+          "paragraphs": [
+            "Brush twice daily, floss regularly, and repeat professional cleaning every six months."
+          ],
+          "list": [
+            "Brush twice a day",
+            "Floss daily",
+            "Six-monthly cleaning"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "children-dental-care-guide",
+      "title": "Children's Dental Care: A Guide for Parents",
+      "category": "Pediatric",
+      "excerpt": "Milk teeth matter. Gentle pediatric dental care protects your child's smile, speech and confidence from an early age.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-pediatric.webp",
+      "imageAlt": "Demo image for Children's Dental Care: A Guide for Parents",
+      "imageDemo": true,
+      "service": "Pediatric Dentistry",
+      "sections": [
+        {
+          "heading": "Why milk teeth matter",
+          "paragraphs": [
+            "Healthy milk teeth help children eat, speak and guide permanent teeth into place. Cavities in milk teeth can cause pain and infection."
+          ],
+          "list": []
+        },
+        {
+          "heading": "What happens at a child visit",
+          "paragraphs": [
+            "A gentle examination, cleaning or filling if needed, and simple guidance for parents on brushing, diet and habits."
+          ],
+          "list": []
+        },
+        {
+          "heading": "Home care for kids",
+          "paragraphs": [
+            "Help your child brush twice daily with a small amount of fluoride toothpaste and limit sweets and sticky snacks."
+          ],
+          "list": [
+            "Brush morning and night",
+            "Limit sweets",
+            "Six-monthly check-up"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-xray-rvg-guide",
+      "title": "Digital RVG X-ray: Faster, Clearer Diagnosis",
+      "category": "Technology",
+      "excerpt": "Digital RVG X-ray shows hidden decay, root problems and impacted teeth in seconds, with much less radiation than film X-ray.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-xray.webp",
+      "imageAlt": "Demo image for Digital RVG X-ray: Faster, Clearer Diagnosis",
+      "imageDemo": true,
+      "service": "Digital X-ray (RVG)",
+      "sections": [
+        {
+          "heading": "Why X-ray is needed",
+          "paragraphs": [
+            "Many dental problems hide below the surface. An X-ray lets the doctor see roots, bone and hidden decay before planning treatment."
+          ],
+          "list": []
+        },
+        {
+          "heading": "Benefits of digital RVG",
+          "paragraphs": [
+            "Images appear in seconds, can be enlarged on screen for clear explanation, and use much less radiation than traditional film."
+          ],
+          "list": [
+            "Quick results",
+            "Less radiation",
+            "Clear on-screen explanation"
+          ]
+        },
+        {
+          "heading": "When we take X-rays",
+          "paragraphs": [
+            "Before root canal, implant and surgical treatment, and whenever pain has no visible cause."
+          ],
+          "list": []
+        }
+      ]
+    },
+    {
+      "slug": "composite-filling-smile-design",
+      "title": "Composite Filling and Smile Design for Front Teeth",
+      "category": "Cosmetic",
+      "excerpt": "A chipped or broken front tooth does not have to spoil your smile. Tooth-coloured composite can rebuild it naturally, often in one visit.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-composite.webp",
+      "imageAlt": "Demo image for Composite Filling and Smile Design for Front Teeth",
+      "imageDemo": true,
+      "service": "Composite Filling & Smile Design",
+      "sections": [
+        {
+          "heading": "What composite can fix",
+          "paragraphs": [
+            "Chipped edges, small fractures, decayed front teeth and small gaps can be rebuilt with tooth-coloured composite matched to your teeth."
+          ],
+          "list": []
+        },
+        {
+          "heading": "What happens during treatment",
+          "paragraphs": [
+            "The damaged part is cleaned and rebuilt layer by layer, shaped to your natural tooth form, then polished smooth and shiny."
+          ],
+          "list": []
+        },
+        {
+          "heading": "Looking after your filling",
+          "paragraphs": [
+            "Avoid biting very hard food with the filled tooth, brush and floss normally, and visit if it ever feels rough or high."
+          ],
+          "list": [
+            "No hard biting on the tooth",
+            "Normal brushing and flossing",
+            "Regular check-ups"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dental-checkup-every-six-months",
+      "title": "Why a Dental Check-up Every Six Months Matters",
+      "category": "Preventive Care",
+      "excerpt": "Small dental problems are easy and affordable to treat. A six-monthly check-up catches decay and gum disease before they become pain.",
+      "readTime": "4 min read",
+      "author": "Azan Specialized Dental Care and Maxillo-facial surgery center Team (Demo)",
+      "image": "images/blog-checkup.webp",
+      "imageAlt": "Demo image for Why a Dental Check-up Every Six Months Matters",
+      "imageDemo": true,
+      "service": "Scaling & Polishing",
+      "sections": [
+        {
+          "heading": "Problems start silently",
+          "paragraphs": [
+            "Early decay and gum disease rarely hurt. By the time pain starts, treatment is bigger and more costly."
+          ],
+          "list": []
+        },
+        {
+          "heading": "What happens at a check-up",
+          "paragraphs": [
+            "Examination of teeth and gums, professional cleaning if needed, digital X-ray only when required, and a clear treatment plan."
+          ],
+          "list": [
+            "Teeth and gum examination",
+            "Cleaning advice",
+            "Early treatment planning"
+          ]
+        },
+        {
+          "heading": "A healthy habit",
+          "paragraphs": [
+            "Book your check-up every six months and keep your smile healthy for life."
+          ],
+          "list": []
+        }
+      ]
+    }
+  ]
+}

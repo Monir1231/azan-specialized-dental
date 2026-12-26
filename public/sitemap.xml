@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Demo concept sitemap: replace domain with clinic live domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.azanspecializeddental.example/#/</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/about</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/services</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/doctors</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/doctors/dr-tabassum-islam-toma</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/gallery</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/reviews</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/results</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/appointment</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/faq</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/contact</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/root-canal-treatment-signs</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/dental-implant-care-guide</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/braces-orthodontics-guide</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/wisdom-tooth-extraction-recovery</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/professional-cleaning-scaling</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/children-dental-care-guide</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/digital-xray-rvg-guide</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/composite-filling-smile-design</loc></url>
+  <url><loc>https://www.azanspecializeddental.example/#/blog/dental-checkup-every-six-months</loc></url>
+</urlset>
