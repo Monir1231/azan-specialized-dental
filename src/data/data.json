@@ -649,7 +649,7 @@
           "Gentle, fear-free care",
           "Female doctor available"
         ],
-        "image": "images/real-clinician-desk.webp",
+        "image": "images/freevisit.png",
         "imageAlt": "Real photo inside the clinic, clinician in white coat at the desk",
         "imageCaption": "Clinic photo — Facebook",
         "imageDemo": false,
@@ -664,7 +664,7 @@
           "Apex Locator & Endomotor",
           "Autoclave sterilisation"
         ],
-        "image": "images/real-operatory.webp",
+        "image": "images/xraimag.png",
         "imageAlt": "Real photo of the clinic treatment room with dental unit and handheld X-ray device",
         "imageCaption": "Clinic photo — Google Maps",
         "imageDemo": false,

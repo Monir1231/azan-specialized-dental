@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router";
-import servecImage from '../../../client/public/images/servecImage.png'
+import servecImage from '/public/images/servecImage.png'
 import {
   ArrowRight,
   BadgeCheck,
